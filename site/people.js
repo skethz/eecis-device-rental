@@ -39,6 +39,7 @@ export const PEOPLE = [
   {"name": "Andrea Cossettini", "email": "cosandre@iis.ee.ethz.ch", "group": "Digital Circuits and Systems (Prof. Benini)"},
   {"name": "Pu Deng", "email": "pudeng@iis.ee.ethz.ch", "group": "Digital Circuits and Systems (Prof. Benini)"},
   {"name": "Sahand Divsalar", "email": "sdivsalar@ethz.ch", "group": "Digital Circuits and Systems (Prof. Benini)"},
+  {"name": "Gianmarco Fortunelli", "email": "gfortunelli@student.ethz.ch", "group": "Digital Circuits and Systems (Prof. Benini)"},
   {"name": "Sebastian Frey", "email": "sebastian.frey@iis.ee.ethz.ch", "group": "Digital Circuits and Systems (Prof. Benini)"},
   {"name": "Tim Frey", "email": "timfrey@student.ethz.ch", "group": "Digital Circuits and Systems (Prof. Benini)"},
   {"name": "Zexin Fu", "email": "zexifu@student.ethz.ch", "group": "Digital Circuits and Systems (Prof. Benini)"},
